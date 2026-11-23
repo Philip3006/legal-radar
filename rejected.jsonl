@@ -12441,3 +12441,10 @@
 {"id": "dip:338789", "grund": "prefilter", "ts": "2026-11-16"}
 {"id": "dip:338284", "grund": "prefilter", "ts": "2026-11-16"}
 {"id": "dip:325947", "grund": "prefilter", "ts": "2026-11-16"}
+{"event": "run_start", "ts": "2026-11-23", "source": "dip"}
+{"id": "dip:341264", "grund": "prefilter", "ts": "2026-11-23"}
+{"id": "dip:340174", "grund": "prefilter", "ts": "2026-11-23"}
+{"id": "dip:340171", "grund": "prefilter", "ts": "2026-11-23"}
+{"id": "dip:340170", "grund": "llm_verify_fail:erf_aufwand_eur", "ts": "2026-11-23"}
+{"id": "dip:340170", "grund": "llm_verify_fail:einmalaufwand_eur", "ts": "2026-11-23"}
+{"id": "dip:340169", "grund": "prefilter", "ts": "2026-11-23"}
