@@ -12479,3 +12479,8 @@
 {"event": "run_start", "ts": "2026-12-21", "source": "dip"}
 {"id": "dip:343168", "grund": "prefilter", "ts": "2026-12-21"}
 {"id": "dip:343167", "grund": "prefilter", "ts": "2026-12-21"}
+{"event": "run_start", "ts": "2026-12-28", "source": "dip"}
+{"id": "dip:342195", "grund": "prefilter", "ts": "2026-12-28"}
+{"id": "dip:343178", "grund": "prefilter", "ts": "2026-12-28"}
+{"id": "dip:343177", "grund": "prefilter", "ts": "2026-12-28"}
+{"id": "dip:343176", "grund": "prefilter", "ts": "2026-12-28"}
